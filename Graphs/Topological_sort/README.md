@@ -22,3 +22,10 @@ Cycle Detection:
 If all vertices are processed, the graph is a DAG (no cycle).
 If some vertices remain unprocessed, the graph contains a cycle.
 
+-if the input graph is valid, indegree should never become negative.
+-Each indegree is decremented exactly as many times as it was incremented.
+
+
+-**DFS Topological Sort**: Add nodes after recursion finishes , so reverse the answer at the end.
+-**Kahn's Algorithm**: Add nodes when they are removed from the queue (their prerequisites are already satisfied), so do not reverse the answer.
+
