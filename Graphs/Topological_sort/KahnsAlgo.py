@@ -1,7 +1,7 @@
 
 
 # Kahn's Algorithm (Topological Sort using BFS).
-# 
+
 from collections import deque
 class Solution:
     def topoSort(self, V, edges):

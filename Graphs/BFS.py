@@ -1,7 +1,7 @@
 
 class Solution:
     def bfs(self, adj):
-        # code here
+       
         visited=set() 
         visited.add(0)
         

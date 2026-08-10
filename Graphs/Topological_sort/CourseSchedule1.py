@@ -1,5 +1,5 @@
 
--[Problem](https://www.geeksforgeeks.org/problems/course-schedule-i/1)
+ https://www.geeksforgeeks.org/problems/course-schedule-i/1
 
 class Solution:
     def canFinish(self, n, prerequisites):
